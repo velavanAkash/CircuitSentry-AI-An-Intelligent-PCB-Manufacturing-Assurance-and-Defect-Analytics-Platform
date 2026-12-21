@@ -50,7 +50,7 @@ The system also supports user-uploaded PCB images for inspection.
 DeepPCB – PCB Defect Detection Dataset
 
 ### Dataset Source
-[DeepPCB – GitHub Repository](https://github.com/tangsanli5201/DeepPCB)
+[DeepPCB Dataset]((https://platform.ultralytics.com/ultralytics/datasets/deeppcb))
 
 The dataset contains PCB test images, defect-free template images and annotation files containing defect bounding-box information.
 
