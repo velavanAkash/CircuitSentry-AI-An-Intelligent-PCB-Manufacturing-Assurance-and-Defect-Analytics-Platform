@@ -1,0 +1,69 @@
+{
+  "image": "C:\\Users\\velav\\Downloads\\AIML Course\\project\\datasets\\DeepPCB-master\\PCBData\\group20085\\20085\\20085291_test.jpg",
+  "predicted_defects": [
+    "open",
+    "short",
+    "mousebite",
+    "spur",
+    "copper",
+    "pin-hole"
+  ],
+  "combined_probabilities": [
+    0.9586383104324341,
+    0.970611572265625,
+    0.9291812181472778,
+    0.9284092783927917,
+    0.9437472820281982,
+    0.9484312534332275
+  ],
+  "blip_caption": "a circuit with a circuit board and a circuit board",
+  "nlp_report": {
+    "image_id": "20085291_test",
+    "status": "REVIEW REQUIRED",
+    "findings": [
+      {
+        "defect": "short",
+        "confidence": 0.970611572265625,
+        "description": "small notch or bite along the routed PCB edge",
+        "recommended_action": "Review routing, milling and depaneling tool condition.",
+        "retrieval_similarity": 0.1423570884311559
+      },
+      {
+        "defect": "open",
+        "confidence": 0.9586383104324341,
+        "description": "small notch or bite along the routed PCB edge",
+        "recommended_action": "Review routing, milling and depaneling tool condition.",
+        "retrieval_similarity": 0.1423570884311559
+      },
+      {
+        "defect": "pin-hole",
+        "confidence": 0.9484312534332275,
+        "description": "tiny hole or void in copper or plated surface",
+        "recommended_action": "Review plating bath, surface preparation and coating thickness.",
+        "retrieval_similarity": 0.3445116907787755
+      },
+      {
+        "defect": "copper",
+        "confidence": 0.9437472820281982,
+        "description": "small notch or bite along the routed PCB edge",
+        "recommended_action": "Review routing, milling and depaneling tool condition.",
+        "retrieval_similarity": 0.17917692092145626
+      },
+      {
+        "defect": "mousebite",
+        "confidence": 0.9291812181472778,
+        "description": "small notch or bite along the routed PCB edge",
+        "recommended_action": "Review routing, milling and depaneling tool condition.",
+        "retrieval_similarity": 0.2847141768623118
+      },
+      {
+        "defect": "spur",
+        "confidence": 0.9284092783927917,
+        "description": "unwanted copper protrusion extending from a trace or pad",
+        "recommended_action": "Inspect etching parameters and remove conductive protrusions.",
+        "retrieval_similarity": 0.14885330911719724
+      }
+    ],
+    "report_text": "PCB INSPECTION: 20085291_test\nStatus: REVIEW REQUIRED\nDefect classes detected: 6\n1. short — confidence 97.1%\n   Finding: small notch or bite along the routed PCB edge\n   Action: Review routing, milling and depaneling tool condition.\n2. open — confidence 95.9%\n   Finding: small notch or bite along the routed PCB edge\n   Action: Review routing, milling and depaneling tool condition.\n3. pin-hole — confidence 94.8%\n   Finding: tiny hole or void in copper or plated surface\n   Action: Review plating bath, surface preparation and coating thickness.\n4. copper — confidence 94.4%\n   Finding: small notch or bite along the routed PCB edge\n   Action: Review routing, milling and depaneling tool condition.\n5. mousebite — confidence 92.9%\n   Finding: small notch or bite along the routed PCB edge\n   Action: Review routing, milling and depaneling tool condition.\n6. spur — confidence 92.8%\n   Finding: unwanted copper protrusion extending from a trace or pad\n   Action: Inspect etching parameters and remove conductive protrusions.\nNote: model predictions are decision-support signals and require production QA validation."
+  }
+}

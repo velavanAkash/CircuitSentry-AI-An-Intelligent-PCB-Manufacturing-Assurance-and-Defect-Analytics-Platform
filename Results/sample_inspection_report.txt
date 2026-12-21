@@ -1,0 +1,2 @@
+DeepPCB test sample: the vision model detected 6 defect type(s): open, short, mousebite, spur, copper, pin-hole.
+Confidence: open 97.0%; short 93.4%; mousebite 81.1%; spur 82.7%; copper 87.8%; pin-hole 92.1%

@@ -1,0 +1,11 @@
+MODEL COMPARISON SUMMARY
+======================================================================
+              Model  Best Val F1 Test Precision Test Recall   Test F1 Training Time         Regularization
+           Original     0.906200         0.8505      0.9846    0.9062       ~15 min                   None
+Extended (Batch 32)     0.901000            N/A         N/A       N/A       ~25 min             Batch size
+        Regularized     0.922598         0.8409       0.996  0.905348    ~10 epochs Dropout + Weight Decay
+
+Best Regularized F1: 0.9226
+Test Precision: 0.8409
+Test Recall: 0.9960
+Test F1: 0.9053

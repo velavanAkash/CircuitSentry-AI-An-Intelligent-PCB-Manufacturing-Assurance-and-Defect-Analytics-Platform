@@ -1,0 +1,6 @@
+Model,Evaluation split,Samples F1
+Random Forest (handcrafted features),ML internal validation,0.8927250180375179
+Extra Trees (handcrafted features),ML internal validation,0.8761773989898989
+RBF-SVM (scaled handcrafted features),ML internal validation,0.7348444264069263
+Original ResNet-18,DeepPCB held-out test,0.8997792207792206
+Regularized ResNet-18,DeepPCB held-out test,0.9053483405483405
