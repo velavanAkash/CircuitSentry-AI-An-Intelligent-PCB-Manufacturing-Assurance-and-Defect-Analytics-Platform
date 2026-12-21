@@ -1,4 +1,4 @@
-# CircuitSentry AI – Intelligent PCB Manufacturing Assurance & Defect Analytics
+# CircuitSentry AI – AnIntelligent PCB Manufacturing Assurance & Defect Analytics Platform
 
 ## Project Overview
 
