@@ -9,7 +9,7 @@ DeepPCB is a PCB inspection dataset containing test PCB images, defect-free temp
 **Dataset Name:** DeepPCB  
 **Domain:** Electronics Manufacturing / PCB Quality Inspection  
 **Task:** PCB Defect Detection and Classification  
-**Source:** [DeepPCB – Official GitHub Repository](https://github.com/tangsanli5201/DeepPCB)
+**Source:** [DeepPCB – Dataset]((https://platform.ultralytics.com/ultralytics/datasets/deeppcb))
 
 ## 2. Dataset Structure
 
