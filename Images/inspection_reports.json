@@ -1,0 +1,472 @@
+[
+  {
+    "image_id": "20085291_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.9514,
+      "short": 0.8762,
+      "mousebite": 0.8374,
+      "spur": 0.8754,
+      "copper": 0.91,
+      "pin-hole": 0.952
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  },
+  {
+    "image_id": "20085292_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.9575,
+      "short": 0.8122,
+      "mousebite": 0.8333,
+      "spur": 0.8913,
+      "copper": 0.9321,
+      "pin-hole": 0.7658
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  },
+  {
+    "image_id": "20085293_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.8773,
+      "short": 0.6833,
+      "mousebite": 0.8592,
+      "spur": 0.9023,
+      "copper": 0.9157,
+      "pin-hole": 0.8204
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  },
+  {
+    "image_id": "20085294_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.6712,
+      "short": 0.5488,
+      "mousebite": 0.8081,
+      "spur": 0.7032,
+      "copper": 0.7091,
+      "pin-hole": 0.8068
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  },
+  {
+    "image_id": "20085295_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.9506,
+      "short": 0.8243,
+      "mousebite": 0.795,
+      "spur": 0.91,
+      "copper": 0.9557,
+      "pin-hole": 0.6772
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  },
+  {
+    "image_id": "20085296_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.9482,
+      "short": 0.7588,
+      "mousebite": 0.835,
+      "spur": 0.8659,
+      "copper": 0.9104,
+      "pin-hole": 0.9413
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  },
+  {
+    "image_id": "20085297_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.9036,
+      "short": 0.8618,
+      "mousebite": 0.8769,
+      "spur": 0.8432,
+      "copper": 0.873,
+      "pin-hole": 0.9053
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  },
+  {
+    "image_id": "20085298_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.8616,
+      "short": 0.8958,
+      "mousebite": 0.8838,
+      "spur": 0.7741,
+      "copper": 0.6838,
+      "pin-hole": 0.8594
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  },
+  {
+    "image_id": "20085299_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.8244,
+      "short": 0.6358,
+      "mousebite": 0.8196,
+      "spur": 0.7551,
+      "copper": 0.8536,
+      "pin-hole": 0.8016
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  },
+  {
+    "image_id": "20085300_test",
+    "detected_defects": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "copper",
+      "pin-hole"
+    ],
+    "confidence": {
+      "open": 0.9468,
+      "short": 0.7472,
+      "mousebite": 0.8381,
+      "spur": 0.9014,
+      "copper": 0.8952,
+      "pin-hole": 0.8028
+    },
+    "defect_explanations": {
+      "open": {
+        "explanation": "An open circuit is a broken conductive path that interrupts electrical continuity.",
+        "retrieval_similarity": 0.267
+      },
+      "short": {
+        "explanation": "A short circuit is an unintended conductive connection between separate circuit paths.",
+        "retrieval_similarity": 0.2578
+      },
+      "mousebite": {
+        "explanation": "A mousebite is a small irregular notch or bite-like edge defect on the PCB.",
+        "retrieval_similarity": 0.2525
+      },
+      "spur": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2948
+      },
+      "copper": {
+        "explanation": "A spur is an unwanted thin copper protrusion extending from a conductive trace.",
+        "retrieval_similarity": 0.2041
+      },
+      "pin-hole": {
+        "explanation": "A pin-hole is a small hole-like defect or void in the PCB surface or copper.",
+        "retrieval_similarity": 0.5275
+      }
+    },
+    "blip_caption": null,
+    "caption_note": null
+  }
+]

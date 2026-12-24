@@ -1,0 +1,38 @@
+{
+  "test_metrics": {
+    "sample_precision": 0.8388666666666668,
+    "sample_recall": 0.9797333333333333,
+    "sample_f1": 0.8962642135642134,
+    "micro_f1": 0.9038139534883721,
+    "macro_f1": 0.9018948763127727,
+    "hamming_loss": 0.17233333333333334
+  },
+  "class_thresholds": {
+    "open": 0.5,
+    "short": 0.4000000059604645,
+    "mousebite": 0.20000000298023224,
+    "spur": 0.44999998807907104,
+    "copper": 0.6000000238418579,
+    "pin-hole": 0.20000000298023224
+  },
+  "classical_ml_validation": [
+    {
+      "Model": "Extra Trees",
+      "Validation sample-F1": 0.8881304112554111,
+      "Precision": 0.8459375,
+      "Recall": 0.9535416666666666
+    },
+    {
+      "Model": "Random Forest",
+      "Validation sample-F1": 0.881024531024531,
+      "Precision": 0.8708333333333333,
+      "Recall": 0.9116666666666667
+    },
+    {
+      "Model": "Linear SVM",
+      "Validation sample-F1": 0.7717996933621933,
+      "Precision": 0.8334374999999999,
+      "Recall": 0.759375
+    }
+  ]
+}
